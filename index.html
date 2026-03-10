@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joyeux Anniversaire Papa Tony 🎂</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap');
+
+    :root {
+      --gold: #D4A843;
+      --gold-light: #F0D78C;
+      --cream: #FFF8EC;
+      --dark: #2C1810;
+      --warm-gray: #5C4A3A;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Lato', sans-serif;
+      background: var(--cream);
+      color: var(--dark);
+      overflow-x: hidden;
+    }
+
+    /* ── Hero Section ── */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(135deg, #2C1810 0%, #4A2C1A 50%, #2C1810 100%);
+      color: var(--cream);
+      position: relative;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: radial-gradient(ellipse at center, rgba(212,168,67,0.15) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .sparkle {
+      font-size: 2rem;
+      margin-bottom: 10px;
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 0.6; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.1); }
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.5rem, 7vw, 4.5rem);
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 10px;
+      line-height: 1.2;
+    }
+
+    .hero .subtitle {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.3rem, 4vw, 2rem);
+      color: var(--gold-light);
+      margin-bottom: 8px;
+      font-weight: 400;
+    }
+
+    .hero .age {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(3rem, 10vw, 6rem);
+      color: var(--gold);
+      font-weight: 700;
+      margin: 15px 0;
+      text-shadow: 0 0 40px rgba(212,168,67,0.3);
+    }
+
+    .hero .age span {
+      font-size: 0.5em;
+      vertical-align: middle;
+      color: var(--gold-light);
+    }
+
+    /* ── Message Section ── */
+    .message-section {
+      padding: 60px 20px;
+      text-align: center;
+      background: var(--cream);
+    }
+
+    .message-card {
+      max-width: 700px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 20px;
+      padding: 50px 40px;
+      box-shadow: 0 10px 40px rgba(44,24,16,0.08);
+      border: 1px solid rgba(212,168,67,0.2);
+    }
+
+    .message-card .quote-mark {
+      font-size: 4rem;
+      color: var(--gold);
+      line-height: 1;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .message-card p {
+      font-size: clamp(1.2rem, 3vw, 1.5rem);
+      line-height: 1.8;
+      color: var(--warm-gray);
+      margin: 20px 0;
+      font-weight: 300;
+    }
+
+    .message-card .signature {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.3rem;
+      color: var(--gold);
+      font-style: italic;
+      margin-top: 20px;
+    }
+
+    /* ── Music Player Section ── */
+    .music-section {
+      padding: 60px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #2C1810 0%, #3D2415 100%);
+      color: var(--cream);
+    }
+
+    .music-section h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.5rem, 4vw, 2.2rem);
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .music-section .music-subtitle {
+      font-size: 1.1rem;
+      color: var(--gold-light);
+      margin-bottom: 30px;
+      font-weight: 300;
+    }
+
+    .play-btn {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 4px solid var(--gold);
+      background: rgba(212,168,67,0.15);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s ease;
+      margin: 20px 0;
+    }
+
+    .play-btn:hover {
+      background: rgba(212,168,67,0.3);
+      transform: scale(1.05);
+      box-shadow: 0 0 30px rgba(212,168,67,0.3);
+    }
+
+    .play-btn:active {
+      transform: scale(0.95);
+    }
+
+    .play-btn svg {
+      width: 50px;
+      height: 50px;
+      fill: var(--gold);
+      margin-left: 8px;
+    }
+
+    .play-btn.playing svg {
+      margin-left: 0;
+    }
+
+    .play-label {
+      font-size: 1.2rem;
+      color: var(--gold-light);
+      margin-top: 10px;
+      font-weight: 300;
+    }
+
+    /* Simple progress bar */
+    .progress-container {
+      max-width: 400px;
+      margin: 20px auto 0;
+      display: none;
+    }
+
+    .progress-container.active {
+      display: block;
+    }
+
+    .progress-bar {
+      width: 100%;
+      height: 6px;
+      background: rgba(212,168,67,0.2);
+      border-radius: 3px;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--gold);
+      border-radius: 3px;
+      width: 0%;
+      transition: width 0.1s linear;
+    }
+
+    .time-display {
+      font-size: 0.9rem;
+      color: var(--gold-light);
+      margin-top: 8px;
+      font-weight: 300;
+    }
+
+    /* ── Photo Gallery ── */
+    .gallery-section {
+      padding: 60px 20px;
+      background: var(--cream);
+    }
+
+    .gallery-section h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.5rem, 4vw, 2.2rem);
+      color: var(--dark);
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .gallery-section h2 .accent {
+      color: var(--gold);
+    }
+
+    .gallery-grid {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .gallery-item {
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 20px rgba(44,24,16,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      background: white;
+      cursor: pointer;
+    }
+
+    .gallery-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 40px rgba(44,24,16,0.15);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* ── Lightbox ── */
+    .lightbox {
+      display: none;
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.92);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .lightbox.active {
+      display: flex;
+    }
+
+    .lightbox img {
+      max-width: 90%;
+      max-height: 85vh;
+      border-radius: 10px;
+      object-fit: contain;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 20px;
+      right: 30px;
+      font-size: 2.5rem;
+      color: white;
+      cursor: pointer;
+      background: none;
+      border: none;
+      line-height: 1;
+    }
+
+    .lightbox-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 3rem;
+      color: white;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 20px;
+      opacity: 0.7;
+      transition: opacity 0.2s;
+    }
+
+    .lightbox-nav:hover { opacity: 1; }
+    .lightbox-prev { left: 10px; }
+    .lightbox-next { right: 10px; }
+
+    /* ── Footer ── */
+    .footer {
+      padding: 40px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #2C1810 0%, #4A2C1A 100%);
+      color: var(--gold-light);
+    }
+
+    .footer p {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.3rem;
+    }
+
+    .footer .heart {
+      color: #e74c3c;
+      font-size: 1.5rem;
+      animation: heartbeat 1.5s ease-in-out infinite;
+    }
+
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+
+    /* ── Responsive ── */
+    @media (max-width: 600px) {
+      .message-card { padding: 30px 25px; }
+      .gallery-grid { grid-template-columns: 1fr; }
+      .gallery-item img { height: 280px; }
+      .play-btn { width: 100px; height: 100px; }
+      .play-btn svg { width: 40px; height: 40px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="sparkle">✨</div>
+    <h1>Joyeux Anniversaire</h1>
+    <div class="subtitle">Papa Tony</div>
+    <div class="age">65 <span>ans</span></div>
+    <div class="sparkle">🎂</div>
+  </section>
+
+  <!-- Message -->
+  <section class="message-section">
+    <div class="message-card">
+      <div class="quote-mark">"</div>
+      <p>Joyeux anniversaire papa ! Nous te souhaitons une merveilleuse journée remplie de joie, de santé et de bonheur.</p>
+      <div class="signature">Avec tout notre amour, Gaju et Gisa ❤️</div>
+    </div>
+  </section>
+
+  <!-- Music Player -->
+  <section class="music-section">
+    <h2>🎵 Ta Chanson</h2>
+    <p class="music-subtitle">Appuie pour écouter</p>
+
+    <button class="play-btn" id="playBtn" onclick="togglePlay()">
+      <svg id="playIcon" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+      <svg id="pauseIcon" viewBox="0 0 24 24" style="display:none"><rect x="5" y="3" width="4" height="18"/><rect x="15" y="3" width="4" height="18"/></svg>
+    </button>
+
+    <div class="play-label" id="playLabel">▶ Appuie ici pour écouter</div>
+
+    <div class="progress-container" id="progressContainer">
+      <div class="progress-bar" id="progressBar" onclick="seek(event)">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <div class="time-display" id="timeDisplay">0:00 / 0:00</div>
+    </div>
+  </section>
+
+  <!-- Photo Gallery -->
+  <section class="gallery-section">
+    <h2>📸 <span class="accent">Souvenirs</span> à travers les années</h2>
+    <div class="gallery-grid" id="gallery">
+      <!-- Photos injected by JS -->
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" onclick="closeLightbox()">×</button>
+    <button class="lightbox-nav lightbox-prev" onclick="navigateLightbox(-1)">‹</button>
+    <img id="lightboxImg" src="" alt="Photo">
+    <button class="lightbox-nav lightbox-next" onclick="navigateLightbox(1)">›</button>
+  </div>
+
+  <!-- Footer -->
+  <section class="footer">
+    <p>Bonne fête Papa Tony <span class="heart">❤️</span></p>
+  </section>
+
+  <audio id="audio" preload="auto">
+    <source src="song.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    // ── Photos ──
+    const photos = [
+      'images/photo_76.jpg',
+      'images/photo_77.jpg',
+      'images/photo_78.jpg',
+      'images/photo_79.jpg',
+      'images/photo_80.jpg',
+      'images/photo_81.jpg',
+      'images/photo_82.jpg',
+      'images/photo_83.jpg',
+      'images/photo_84.jpg',
+      'images/photo_85.jpg',
+      'images/photo_86.jpg',
+      'images/photo_87.jpg'
+    ];
+
+    const gallery = document.getElementById('gallery');
+    photos.forEach((src, i) => {
+      const item = document.createElement('div');
+      item.className = 'gallery-item';
+      item.innerHTML = `<img src="${src}" alt="Papa Tony - Souvenir ${i + 1}" loading="lazy">`;
+      item.onclick = () => openLightbox(i);
+      gallery.appendChild(item);
+    });
+
+    // ── Audio Player ──
+    const audio = document.getElementById('audio');
+    const playBtn = document.getElementById('playBtn');
+    const playIcon = document.getElementById('playIcon');
+    const pauseIcon = document.getElementById('pauseIcon');
+    const playLabel = document.getElementById('playLabel');
+    const progressContainer = document.getElementById('progressContainer');
+    const progressFill = document.getElementById('progressFill');
+    const timeDisplay = document.getElementById('timeDisplay');
+    let isPlaying = false;
+
+    function togglePlay() {
+      if (isPlaying) {
+        audio.pause();
+        playIcon.style.display = 'block';
+        pauseIcon.style.display = 'none';
+        playLabel.textContent = '▶ Appuie pour continuer';
+        playBtn.classList.remove('playing');
+      } else {
+        audio.play();
+        playIcon.style.display = 'none';
+        pauseIcon.style.display = 'block';
+        playLabel.textContent = '⏸ En cours de lecture...';
+        progressContainer.classList.add('active');
+        playBtn.classList.add('playing');
+      }
+      isPlaying = !isPlaying;
+    }
+
+    audio.addEventListener('timeupdate', () => {
+      if (audio.duration) {
+        const pct = (audio.currentTime / audio.duration) * 100;
+        progressFill.style.width = pct + '%';
+        timeDisplay.textContent = formatTime(audio.currentTime) + ' / ' + formatTime(audio.duration);
+      }
+    });
+
+    audio.addEventListener('ended', () => {
+      isPlaying = false;
+      playIcon.style.display = 'block';
+      pauseIcon.style.display = 'none';
+      playLabel.textContent = '▶ Écouter encore';
+      progressFill.style.width = '0%';
+      playBtn.classList.remove('playing');
+    });
+
+    function seek(e) {
+      const rect = e.currentTarget.getBoundingClientRect();
+      const pct = (e.clientX - rect.left) / rect.width;
+      audio.currentTime = pct * audio.duration;
+    }
+
+    function formatTime(s) {
+      const m = Math.floor(s / 60);
+      const sec = Math.floor(s % 60);
+      return m + ':' + (sec < 10 ? '0' : '') + sec;
+    }
+
+    // ── Lightbox ──
+    let currentPhoto = 0;
+
+    function openLightbox(index) {
+      currentPhoto = index;
+      document.getElementById('lightboxImg').src = photos[index];
+      document.getElementById('lightbox').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    function navigateLightbox(dir) {
+      currentPhoto = (currentPhoto + dir + photos.length) % photos.length;
+      document.getElementById('lightboxImg').src = photos[currentPhoto];
+    }
+
+    // Close lightbox on background click
+    document.getElementById('lightbox').addEventListener('click', (e) => {
+      if (e.target.id === 'lightbox') closeLightbox();
+    });
+
+    // Keyboard navigation
+    document.addEventListener('keydown', (e) => {
+      if (!document.getElementById('lightbox').classList.contains('active')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') navigateLightbox(-1);
+      if (e.key === 'ArrowRight') navigateLightbox(1);
+    });
+  </script>
+
+</body>
+</html>
