@@ -3,16 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Joyeux Anniversaire Papa Tony 🎂</title>
+  <title>Joyeux Anniversaire Papa 🎂</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap');
 
     :root {
-      --gold: #D4A843;
-      --gold-light: #F0D78C;
-      --cream: #FFF8EC;
-      --dark: #2C1810;
-      --warm-gray: #5C4A3A;
+      --sky: #4A90D9;
+      --sky-light: #7BB3E0;
+      --sky-soft: #E8F2FC;
+      --white: #FFFFFF;
+      --cream: #F7FAFD;
+      --gold: #E8B84B;
+      --gold-light: #F5D88A;
+      --dark: #1E3A5F;
+      --text: #2C4A6E;
+      --text-light: #6889A8;
     }
 
     * {
@@ -24,7 +29,7 @@
     body {
       font-family: 'Lato', sans-serif;
       background: var(--cream);
-      color: var(--dark);
+      color: var(--text);
       overflow-x: hidden;
     }
 
@@ -37,8 +42,8 @@
       justify-content: center;
       text-align: center;
       padding: 40px 20px;
-      background: linear-gradient(135deg, #2C1810 0%, #4A2C1A 50%, #2C1810 100%);
-      color: var(--cream);
+      background: linear-gradient(160deg, #4A90D9 0%, #7BB3E0 40%, #A8D4F0 70%, #D4ECFA 100%);
+      color: var(--white);
       position: relative;
     }
 
@@ -46,7 +51,7 @@
       content: '';
       position: absolute;
       top: 0; left: 0; right: 0; bottom: 0;
-      background: radial-gradient(ellipse at center, rgba(212,168,67,0.15) 0%, transparent 70%);
+      background: radial-gradient(ellipse at top, rgba(255,255,255,0.2) 0%, transparent 60%);
       pointer-events: none;
     }
 
@@ -57,23 +62,24 @@
     }
 
     @keyframes pulse {
-      0%, 100% { opacity: 0.6; transform: scale(1); }
-      50% { opacity: 1; transform: scale(1.1); }
+      0%, 100% { opacity: 0.7; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.15); }
     }
 
     .hero h1 {
       font-family: 'Playfair Display', serif;
       font-size: clamp(2.5rem, 7vw, 4.5rem);
       font-weight: 700;
-      color: var(--gold);
+      color: var(--white);
       margin-bottom: 10px;
       line-height: 1.2;
+      text-shadow: 0 2px 20px rgba(0,0,0,0.1);
     }
 
     .hero .subtitle {
       font-family: 'Playfair Display', serif;
       font-size: clamp(1.3rem, 4vw, 2rem);
-      color: var(--gold-light);
+      color: rgba(255,255,255,0.9);
       margin-bottom: 8px;
       font-weight: 400;
     }
@@ -81,38 +87,38 @@
     .hero .age {
       font-family: 'Playfair Display', serif;
       font-size: clamp(3rem, 10vw, 6rem);
-      color: var(--gold);
+      color: var(--white);
       font-weight: 700;
       margin: 15px 0;
-      text-shadow: 0 0 40px rgba(212,168,67,0.3);
+      text-shadow: 0 2px 30px rgba(0,0,0,0.1);
     }
 
     .hero .age span {
       font-size: 0.5em;
       vertical-align: middle;
-      color: var(--gold-light);
+      color: rgba(255,255,255,0.85);
     }
 
     /* ── Message Section ── */
     .message-section {
       padding: 60px 20px;
       text-align: center;
-      background: var(--cream);
+      background: var(--white);
     }
 
     .message-card {
       max-width: 700px;
       margin: 0 auto;
-      background: white;
-      border-radius: 20px;
+      background: var(--sky-soft);
+      border-radius: 24px;
       padding: 50px 40px;
-      box-shadow: 0 10px 40px rgba(44,24,16,0.08);
-      border: 1px solid rgba(212,168,67,0.2);
+      box-shadow: 0 10px 40px rgba(74,144,217,0.1);
+      border: 1px solid rgba(74,144,217,0.15);
     }
 
     .message-card .quote-mark {
       font-size: 4rem;
-      color: var(--gold);
+      color: var(--sky);
       line-height: 1;
       font-family: 'Playfair Display', serif;
     }
@@ -120,7 +126,7 @@
     .message-card p {
       font-size: clamp(1.2rem, 3vw, 1.5rem);
       line-height: 1.8;
-      color: var(--warm-gray);
+      color: var(--text);
       margin: 20px 0;
       font-weight: 300;
     }
@@ -128,7 +134,7 @@
     .message-card .signature {
       font-family: 'Playfair Display', serif;
       font-size: 1.3rem;
-      color: var(--gold);
+      color: var(--sky);
       font-style: italic;
       margin-top: 20px;
     }
@@ -137,42 +143,69 @@
     .music-section {
       padding: 60px 20px;
       text-align: center;
-      background: linear-gradient(135deg, #2C1810 0%, #3D2415 100%);
-      color: var(--cream);
+      background: linear-gradient(160deg, #1E3A5F 0%, #2C5A8A 50%, #3A6FA0 100%);
+      color: var(--white);
     }
 
     .music-section h2 {
       font-family: 'Playfair Display', serif;
       font-size: clamp(1.5rem, 4vw, 2.2rem);
-      color: var(--gold);
+      color: var(--gold-light);
       margin-bottom: 10px;
     }
 
     .music-section .music-subtitle {
       font-size: 1.1rem;
-      color: var(--gold-light);
+      color: rgba(255,255,255,0.75);
       margin-bottom: 30px;
       font-weight: 300;
     }
 
+    .player-group {
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    .player-block {
+      margin-bottom: 50px;
+    }
+
+    .player-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .player-block .player-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2rem;
+      color: var(--gold-light);
+      margin-bottom: 5px;
+    }
+
+    .player-block .player-desc {
+      font-size: 0.95rem;
+      color: rgba(255,255,255,0.6);
+      margin-bottom: 20px;
+      font-weight: 300;
+    }
+
     .play-btn {
-      width: 120px;
-      height: 120px;
+      width: 110px;
+      height: 110px;
       border-radius: 50%;
-      border: 4px solid var(--gold);
-      background: rgba(212,168,67,0.15);
+      border: 3px solid var(--gold);
+      background: rgba(232,184,75,0.12);
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       transition: all 0.3s ease;
-      margin: 20px 0;
+      margin: 10px 0;
     }
 
     .play-btn:hover {
-      background: rgba(212,168,67,0.3);
+      background: rgba(232,184,75,0.25);
       transform: scale(1.05);
-      box-shadow: 0 0 30px rgba(212,168,67,0.3);
+      box-shadow: 0 0 30px rgba(232,184,75,0.25);
     }
 
     .play-btn:active {
@@ -180,10 +213,10 @@
     }
 
     .play-btn svg {
-      width: 50px;
-      height: 50px;
+      width: 44px;
+      height: 44px;
       fill: var(--gold);
-      margin-left: 8px;
+      margin-left: 6px;
     }
 
     .play-btn.playing svg {
@@ -191,16 +224,16 @@
     }
 
     .play-label {
-      font-size: 1.2rem;
-      color: var(--gold-light);
-      margin-top: 10px;
+      font-size: 1.1rem;
+      color: rgba(255,255,255,0.7);
+      margin-top: 8px;
       font-weight: 300;
     }
 
-    /* Simple progress bar */
+    /* Progress bar */
     .progress-container {
-      max-width: 400px;
-      margin: 20px auto 0;
+      max-width: 350px;
+      margin: 15px auto 0;
       display: none;
     }
 
@@ -211,7 +244,7 @@
     .progress-bar {
       width: 100%;
       height: 6px;
-      background: rgba(212,168,67,0.2);
+      background: rgba(232,184,75,0.2);
       border-radius: 3px;
       overflow: hidden;
       cursor: pointer;
@@ -226,10 +259,18 @@
     }
 
     .time-display {
-      font-size: 0.9rem;
-      color: var(--gold-light);
-      margin-top: 8px;
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.5);
+      margin-top: 6px;
       font-weight: 300;
+    }
+
+    .divider {
+      width: 60px;
+      height: 2px;
+      background: rgba(232,184,75,0.3);
+      margin: 0 auto 50px;
+      border-radius: 1px;
     }
 
     /* ── Photo Gallery ── */
@@ -247,7 +288,7 @@
     }
 
     .gallery-section h2 .accent {
-      color: var(--gold);
+      color: var(--sky);
     }
 
     .gallery-grid {
@@ -259,9 +300,9 @@
     }
 
     .gallery-item {
-      border-radius: 15px;
+      border-radius: 16px;
       overflow: hidden;
-      box-shadow: 0 5px 20px rgba(44,24,16,0.1);
+      box-shadow: 0 5px 25px rgba(74,144,217,0.1);
       transition: transform 0.3s ease, box-shadow 0.3s ease;
       background: white;
       cursor: pointer;
@@ -269,7 +310,7 @@
 
     .gallery-item:hover {
       transform: translateY(-5px);
-      box-shadow: 0 15px 40px rgba(44,24,16,0.15);
+      box-shadow: 0 15px 40px rgba(74,144,217,0.18);
     }
 
     .gallery-item img {
@@ -336,8 +377,8 @@
     .footer {
       padding: 40px 20px;
       text-align: center;
-      background: linear-gradient(135deg, #2C1810 0%, #4A2C1A 100%);
-      color: var(--gold-light);
+      background: linear-gradient(160deg, #1E3A5F 0%, #2C5A8A 100%);
+      color: rgba(255,255,255,0.8);
     }
 
     .footer p {
@@ -361,8 +402,8 @@
       .message-card { padding: 30px 25px; }
       .gallery-grid { grid-template-columns: 1fr; }
       .gallery-item img { height: 280px; }
-      .play-btn { width: 100px; height: 100px; }
-      .play-btn svg { width: 40px; height: 40px; }
+      .play-btn { width: 95px; height: 95px; }
+      .play-btn svg { width: 38px; height: 38px; }
     }
   </style>
 </head>
@@ -372,7 +413,7 @@
   <section class="hero">
     <div class="sparkle">✨</div>
     <h1>Joyeux Anniversaire</h1>
-    <div class="subtitle">Papa Tony</div>
+    <div class="subtitle">Papa</div>
     <div class="age">65 <span>ans</span></div>
     <div class="sparkle">🎂</div>
   </section>
@@ -388,30 +429,57 @@
 
   <!-- Music Player -->
   <section class="music-section">
-    <h2>🎵 Ta Chanson</h2>
-    <p class="music-subtitle">Appuie pour écouter</p>
+    <div class="player-group">
 
-    <button class="play-btn" id="playBtn" onclick="togglePlay()">
-      <svg id="playIcon" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
-      <svg id="pauseIcon" viewBox="0 0 24 24" style="display:none"><rect x="5" y="3" width="4" height="18"/><rect x="15" y="3" width="4" height="18"/></svg>
-    </button>
+      <!-- Voice Note -->
+      <div class="player-block">
+        <div class="player-title">💌 Un message pour toi</div>
+        <div class="player-desc">De Gaju et Gisa</div>
 
-    <div class="play-label" id="playLabel">▶ Appuie ici pour écouter</div>
+        <button class="play-btn" id="voicePlayBtn" onclick="togglePlay('voice')">
+          <svg class="play-icon" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+          <svg class="pause-icon" viewBox="0 0 24 24" style="display:none"><rect x="5" y="3" width="4" height="18"/><rect x="15" y="3" width="4" height="18"/></svg>
+        </button>
 
-    <div class="progress-container" id="progressContainer">
-      <div class="progress-bar" id="progressBar" onclick="seek(event)">
-        <div class="progress-fill" id="progressFill"></div>
+        <div class="play-label" id="voicePlayLabel">▶ Appuie ici pour écouter</div>
+
+        <div class="progress-container" id="voiceProgressContainer">
+          <div class="progress-bar" onclick="seek(event, 'voice')">
+            <div class="progress-fill" id="voiceProgressFill"></div>
+          </div>
+          <div class="time-display" id="voiceTimeDisplay">0:00 / 0:00</div>
+        </div>
       </div>
-      <div class="time-display" id="timeDisplay">0:00 / 0:00</div>
+
+      <div class="divider"></div>
+
+      <!-- Song -->
+      <div class="player-block">
+        <div class="player-title">🎵 Ta Chanson</div>
+        <div class="player-desc">Appuie pour écouter</div>
+
+        <button class="play-btn" id="songPlayBtn" onclick="togglePlay('song')">
+          <svg class="play-icon" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+          <svg class="pause-icon" viewBox="0 0 24 24" style="display:none"><rect x="5" y="3" width="4" height="18"/><rect x="15" y="3" width="4" height="18"/></svg>
+        </button>
+
+        <div class="play-label" id="songPlayLabel">▶ Appuie ici pour écouter</div>
+
+        <div class="progress-container" id="songProgressContainer">
+          <div class="progress-bar" onclick="seek(event, 'song')">
+            <div class="progress-fill" id="songProgressFill"></div>
+          </div>
+          <div class="time-display" id="songTimeDisplay">0:00 / 0:00</div>
+        </div>
+      </div>
+
     </div>
   </section>
 
   <!-- Photo Gallery -->
   <section class="gallery-section">
     <h2>📸 <span class="accent">Souvenirs</span> à travers les années</h2>
-    <div class="gallery-grid" id="gallery">
-      <!-- Photos injected by JS -->
-    </div>
+    <div class="gallery-grid" id="gallery"></div>
   </section>
 
   <!-- Lightbox -->
@@ -424,89 +492,114 @@
 
   <!-- Footer -->
   <section class="footer">
-    <p>Bonne fête Papa Tony <span class="heart">❤️</span></p>
+    <p>Bonne fête Papa <span class="heart">❤️</span></p>
   </section>
 
-  <audio id="audio" preload="auto">
+  <audio id="voiceAudio" preload="auto">
+    <source src="voicenote.m4a" type="audio/mp4">
+  </audio>
+
+  <audio id="songAudio" preload="auto">
     <source src="song.mp3" type="audio/mpeg">
   </audio>
 
   <script>
     // ── Photos ──
     const photos = [
-      'images/photo_76.jpg',
-      'images/photo_77.jpg',
-      'images/photo_78.jpg',
-      'images/photo_79.jpg',
-      'images/photo_80.jpg',
-      'images/photo_81.jpg',
-      'images/photo_82.jpg',
-      'images/photo_83.jpg',
-      'images/photo_84.jpg',
-      'images/photo_85.jpg',
-      'images/photo_86.jpg',
-      'images/photo_87.jpg'
+      'images/photo_76.jpg','images/photo_77.jpg','images/photo_78.jpg',
+      'images/photo_79.jpg','images/photo_80.jpg','images/photo_81.jpg',
+      'images/photo_82.jpg','images/photo_83.jpg','images/photo_84.jpg',
+      'images/photo_85.jpg','images/photo_86.jpg','images/photo_87.jpg'
     ];
 
     const gallery = document.getElementById('gallery');
     photos.forEach((src, i) => {
       const item = document.createElement('div');
       item.className = 'gallery-item';
-      item.innerHTML = `<img src="${src}" alt="Papa Tony - Souvenir ${i + 1}" loading="lazy">`;
+      item.innerHTML = `<img src="${src}" alt="Papa - Souvenir ${i + 1}" loading="lazy">`;
       item.onclick = () => openLightbox(i);
       gallery.appendChild(item);
     });
 
-    // ── Audio Player ──
-    const audio = document.getElementById('audio');
-    const playBtn = document.getElementById('playBtn');
-    const playIcon = document.getElementById('playIcon');
-    const pauseIcon = document.getElementById('pauseIcon');
-    const playLabel = document.getElementById('playLabel');
-    const progressContainer = document.getElementById('progressContainer');
-    const progressFill = document.getElementById('progressFill');
-    const timeDisplay = document.getElementById('timeDisplay');
-    let isPlaying = false;
-
-    function togglePlay() {
-      if (isPlaying) {
-        audio.pause();
-        playIcon.style.display = 'block';
-        pauseIcon.style.display = 'none';
-        playLabel.textContent = '▶ Appuie pour continuer';
-        playBtn.classList.remove('playing');
-      } else {
-        audio.play();
-        playIcon.style.display = 'none';
-        pauseIcon.style.display = 'block';
-        playLabel.textContent = '⏸ En cours de lecture...';
-        progressContainer.classList.add('active');
-        playBtn.classList.add('playing');
+    // ── Audio Players ──
+    const players = {
+      voice: {
+        audio: document.getElementById('voiceAudio'),
+        btn: document.getElementById('voicePlayBtn'),
+        label: document.getElementById('voicePlayLabel'),
+        progressContainer: document.getElementById('voiceProgressContainer'),
+        progressFill: document.getElementById('voiceProgressFill'),
+        timeDisplay: document.getElementById('voiceTimeDisplay'),
+        playing: false
+      },
+      song: {
+        audio: document.getElementById('songAudio'),
+        btn: document.getElementById('songPlayBtn'),
+        label: document.getElementById('songPlayLabel'),
+        progressContainer: document.getElementById('songProgressContainer'),
+        progressFill: document.getElementById('songProgressFill'),
+        timeDisplay: document.getElementById('songTimeDisplay'),
+        playing: false
       }
-      isPlaying = !isPlaying;
+    };
+
+    function togglePlay(id) {
+      const p = players[id];
+      const otherId = id === 'voice' ? 'song' : 'voice';
+      const other = players[otherId];
+
+      // Pause the other player if it's playing
+      if (other.playing) {
+        other.audio.pause();
+        other.btn.querySelector('.play-icon').style.display = 'block';
+        other.btn.querySelector('.pause-icon').style.display = 'none';
+        other.label.textContent = '▶ Appuie pour continuer';
+        other.btn.classList.remove('playing');
+        other.playing = false;
+      }
+
+      if (p.playing) {
+        p.audio.pause();
+        p.btn.querySelector('.play-icon').style.display = 'block';
+        p.btn.querySelector('.pause-icon').style.display = 'none';
+        p.label.textContent = '▶ Appuie pour continuer';
+        p.btn.classList.remove('playing');
+      } else {
+        p.audio.play();
+        p.btn.querySelector('.play-icon').style.display = 'none';
+        p.btn.querySelector('.pause-icon').style.display = 'block';
+        p.label.textContent = '⏸ En cours de lecture...';
+        p.progressContainer.classList.add('active');
+        p.btn.classList.add('playing');
+      }
+      p.playing = !p.playing;
     }
 
-    audio.addEventListener('timeupdate', () => {
-      if (audio.duration) {
-        const pct = (audio.currentTime / audio.duration) * 100;
-        progressFill.style.width = pct + '%';
-        timeDisplay.textContent = formatTime(audio.currentTime) + ' / ' + formatTime(audio.duration);
-      }
+    // Progress updates
+    Object.keys(players).forEach(id => {
+      const p = players[id];
+      p.audio.addEventListener('timeupdate', () => {
+        if (p.audio.duration) {
+          const pct = (p.audio.currentTime / p.audio.duration) * 100;
+          p.progressFill.style.width = pct + '%';
+          p.timeDisplay.textContent = formatTime(p.audio.currentTime) + ' / ' + formatTime(p.audio.duration);
+        }
+      });
+      p.audio.addEventListener('ended', () => {
+        p.playing = false;
+        p.btn.querySelector('.play-icon').style.display = 'block';
+        p.btn.querySelector('.pause-icon').style.display = 'none';
+        p.label.textContent = '▶ Écouter encore';
+        p.progressFill.style.width = '0%';
+        p.btn.classList.remove('playing');
+      });
     });
 
-    audio.addEventListener('ended', () => {
-      isPlaying = false;
-      playIcon.style.display = 'block';
-      pauseIcon.style.display = 'none';
-      playLabel.textContent = '▶ Écouter encore';
-      progressFill.style.width = '0%';
-      playBtn.classList.remove('playing');
-    });
-
-    function seek(e) {
+    function seek(e, id) {
+      const p = players[id];
       const rect = e.currentTarget.getBoundingClientRect();
       const pct = (e.clientX - rect.left) / rect.width;
-      audio.currentTime = pct * audio.duration;
+      p.audio.currentTime = pct * p.audio.duration;
     }
 
     function formatTime(s) {
@@ -535,12 +628,10 @@
       document.getElementById('lightboxImg').src = photos[currentPhoto];
     }
 
-    // Close lightbox on background click
     document.getElementById('lightbox').addEventListener('click', (e) => {
       if (e.target.id === 'lightbox') closeLightbox();
     });
 
-    // Keyboard navigation
     document.addEventListener('keydown', (e) => {
       if (!document.getElementById('lightbox').classList.contains('active')) return;
       if (e.key === 'Escape') closeLightbox();
